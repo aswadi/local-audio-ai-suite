@@ -1,0 +1,39 @@
+{
+  "suite_version": "1.0.0",
+  "suite_license": "MIT",
+  "commercial_weights_policy": "STRICT_COMMERCIAL_ONLY (Apache-2.0 / MIT weights verified; CC-BY-NC / CPML blocked)",
+  "third_party_voice_cloning": "DISABLED_BY_POLICY",
+  "loudness_standard": "ITU-R BS.1770-4 K-weighted integrated LUFS",
+  "default_target_lufs": -14.0,
+  "total_items": 1,
+  "total_audio_duration_sec": 10.5471,
+  "total_elapsed_sec": 7.2409,
+  "measured_sec_per_minute_of_audio": 41.1918,
+  "items": [
+    {
+      "id": "tts_piper_neural_voiceover",
+      "pipeline": "tts",
+      "input": "Welcome back to the workshop. Today we are generating local voiceover, seamless background music, and sound effects completely offline using verified commercial-safe model weights.",
+      "output_path": "tts_piper_neural_voiceover.wav",
+      "format": "wav",
+      "sample_rate": 22050,
+      "channels": 1,
+      "model_id": "rhasspy/piper-en_US-lessac-medium",
+      "model_source": "https://huggingface.co/rhasspy/piper-voices",
+      "model_code_license": "MIT",
+      "model_weights_license": "MIT",
+      "execution_backend": "local-weights:rhasspy/piper-en_US-lessac-medium",
+      "voice_preset": "en_US-lessac-medium",
+      "seed": 4202,
+      "duration_sec": 10.5471,
+      "loopable": false,
+      "loop_seam_delta": 0.0,
+      "target_lufs": -14.0,
+      "lufs_before": -17.512,
+      "lufs_after": -14.024,
+      "true_peak_dbfs": -2.043,
+      "sha256": "7741596131fa59b1ffaea5ad95c68f03eec6c06baf5be0be99b121af3c1f99c4",
+      "elapsed_sec": 7.2408
+    }
+  ]
+}

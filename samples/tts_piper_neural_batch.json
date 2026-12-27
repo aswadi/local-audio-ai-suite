@@ -1,0 +1,10 @@
+[
+  {
+    "id": "tts_piper_neural_voiceover",
+    "text": "Welcome back to the workshop. Today we are generating local voiceover, seamless background music, and sound effects completely offline using verified commercial-safe model weights.",
+    "voice": "en_US-lessac-medium",
+    "model_id": "rhasspy/piper-en_US-lessac-medium",
+    "seed": 4202,
+    "output_filename": "tts_piper_neural_voiceover.wav"
+  }
+]

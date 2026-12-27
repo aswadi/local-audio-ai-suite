@@ -1,0 +1,10 @@
+[
+  {
+    "id": "tts_intro_line",
+    "text": "Welcome back to the workshop. Today we are building an offline audio pipeline with clean commercial licenses.",
+    "voice": "af_heart",
+    "model_id": "hexgrad/Kokoro-82M",
+    "seed": 4201,
+    "output_filename": "tts_intro_line.wav"
+  }
+]

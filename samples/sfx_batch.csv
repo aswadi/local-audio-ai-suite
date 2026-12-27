@@ -1,0 +1,4 @@
+id,prompt,duration_sec,model_id,seed,output_filename
+sfx_whoosh_transition,Fast cinematic air whoosh transition swipe,1.2,OpenMOSS-Team/MOSS-SoundEffect-v2.0,9101,sfx_whoosh_transition.wav
+sfx_ui_chime,Bright two-note glass UI confirmation chime,1.1,OpenMOSS-Team/MOSS-SoundEffect-v2.0,9102,sfx_ui_chime.wav
+sfx_footstep_gravel,Crisp double footstep impact on studio floor,1.3,OpenMOSS-Team/MOSS-SoundEffect-v2.0,9103,sfx_footstep_gravel.wav

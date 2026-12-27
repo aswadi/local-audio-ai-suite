@@ -1,0 +1,39 @@
+{
+  "suite_version": "1.0.0",
+  "suite_license": "MIT",
+  "commercial_weights_policy": "STRICT_COMMERCIAL_ONLY (Apache-2.0 / MIT weights verified; CC-BY-NC / CPML blocked)",
+  "third_party_voice_cloning": "DISABLED_BY_POLICY",
+  "loudness_standard": "ITU-R BS.1770-4 K-weighted integrated LUFS",
+  "default_target_lufs": -14.0,
+  "total_items": 1,
+  "total_audio_duration_sec": 7.665,
+  "total_elapsed_sec": 1.0682,
+  "measured_sec_per_minute_of_audio": 8.3616,
+  "items": [
+    {
+      "id": "tts_intro_line",
+      "pipeline": "tts",
+      "input": "Welcome back to the workshop. Today we are building an offline audio pipeline with clean commercial licenses.",
+      "output_path": "tts_intro_line.wav",
+      "format": "wav",
+      "sample_rate": 24000,
+      "channels": 1,
+      "model_id": "hexgrad/Kokoro-82M",
+      "model_source": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "model_code_license": "Apache-2.0",
+      "model_weights_license": "Apache-2.0",
+      "execution_backend": "dsp-mock (builtin/dsp-synth-v1, MIT)",
+      "voice_preset": "af_heart",
+      "seed": 4201,
+      "duration_sec": 7.665,
+      "loopable": false,
+      "loop_seam_delta": 0.0,
+      "target_lufs": -14.0,
+      "lufs_before": -28.458,
+      "lufs_after": -14.026,
+      "true_peak_dbfs": -2.129,
+      "sha256": "4e97c8d25e75d43c2c85a1e1e670f82afe984e25c8d2ce525e37373a61357dad",
+      "elapsed_sec": 1.0681
+    }
+  ]
+}

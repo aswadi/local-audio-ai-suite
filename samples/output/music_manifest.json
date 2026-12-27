@@ -1,0 +1,39 @@
+{
+  "suite_version": "1.0.0",
+  "suite_license": "MIT",
+  "commercial_weights_policy": "STRICT_COMMERCIAL_ONLY (Apache-2.0 / MIT weights verified; CC-BY-NC / CPML blocked)",
+  "third_party_voice_cloning": "DISABLED_BY_POLICY",
+  "loudness_standard": "ITU-R BS.1770-4 K-weighted integrated LUFS",
+  "default_target_lufs": -14.0,
+  "total_items": 1,
+  "total_audio_duration_sec": 18.0,
+  "total_elapsed_sec": 4.0477,
+  "measured_sec_per_minute_of_audio": 13.4923,
+  "items": [
+    {
+      "id": "music_lofi_loop_18s",
+      "pipeline": "music",
+      "input": "Warm lo-fi ambient Rhodes chord progression with soft sub-bass and gentle shaker for product explainer background",
+      "output_path": "music_lofi_loop_18s.wav",
+      "format": "wav",
+      "sample_rate": 24000,
+      "channels": 2,
+      "model_id": "ACE-Step/ACE-Step-v1-3.5B",
+      "model_source": "https://huggingface.co/ACE-Step/ACE-Step-v1-3.5B",
+      "model_code_license": "Apache-2.0",
+      "model_weights_license": "Apache-2.0",
+      "execution_backend": "dsp-mock (builtin/dsp-synth-v1, MIT)",
+      "voice_preset": null,
+      "seed": 7702,
+      "duration_sec": 18.0,
+      "loopable": true,
+      "loop_seam_delta": 0.0,
+      "target_lufs": -14.0,
+      "lufs_before": -12.381,
+      "lufs_after": -14.0,
+      "true_peak_dbfs": -3.505,
+      "sha256": "39fe4a5816b02e4d309dd372e8583c02d83d7b134e69488e8db40f7bddba9231",
+      "elapsed_sec": 4.0477
+    }
+  ]
+}

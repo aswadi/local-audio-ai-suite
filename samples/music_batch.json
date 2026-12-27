@@ -1,0 +1,10 @@
+[
+  {
+    "id": "music_lofi_loop_18s",
+    "prompt": "Warm lo-fi ambient Rhodes chord progression with soft sub-bass and gentle shaker for product explainer background",
+    "duration_sec": 18.0,
+    "model_id": "ACE-Step/ACE-Step-v1-3.5B",
+    "seed": 7702,
+    "output_filename": "music_lofi_loop_18s.wav"
+  }
+]
